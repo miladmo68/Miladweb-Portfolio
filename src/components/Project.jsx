@@ -20,6 +20,14 @@ const FILTERS = [
 const PROJECTS = [
   /* ── Web App ── */
   {
+    title: "Merefold Wardrobe",
+    img: "merefold-wardrobe.png",
+    cat: "app",
+    live: "https://miladmo68.github.io/merefold-wardrobe/",
+    github: "https://github.com/miladmo68/merefold-wardrobe",
+    tech: ["React", "TypeScript", "Express", "Mongoose"],
+  },
+  {
     title: "Kestrel Motor Co.",
     img: "kestrel-motor-co.jpg",
     cat: "app",
