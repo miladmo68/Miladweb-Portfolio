@@ -20,6 +20,14 @@ const FILTERS = [
 const PROJECTS = [
   /* ── Web App ── */
   {
+    title: "Axis Form",
+    img: "axis-form-training.jpg",
+    cat: "app",
+    live: "https://miladmo68.github.io/axis-form-training/",
+    github: "https://github.com/miladmo68/axis-form-training",
+    tech: ["Next.js", "React", "TypeScript", "Playwright"],
+  },
+  {
     title: "Merefold Wardrobe",
     img: "merefold-wardrobe.png",
     cat: "app",
