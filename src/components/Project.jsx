@@ -6,7 +6,7 @@ import GitHubIcon from "@mui/icons-material/GitHub";
 import CloseIcon from "@mui/icons-material/Close";
 import "../assets/styles/ProjectCards.scss";
 
-import { getImg } from "../utils/images";
+import { getImg, getShot } from "../utils/images";
 
 /* 2 ▸ filter buttons */
 const FILTERS = [
@@ -19,6 +19,14 @@ const FILTERS = [
    live / github are optional: buttons only render when the link exists. */
 const PROJECTS = [
   /* ── Web App ── */
+  {
+    title: "Milink Stack",
+    img: "milink-stack-desktop-sm.jpg",
+    fullImg: "milink-stack-desktop.jpg",
+    cat: "app",
+    live: "https://stack.milink.ca/",
+    tech: ["React", "CodeMirror", "Firebase", "Neon"],
+  },
   {
     title: "Axis Form",
     img: "axis-form-training.jpg",
@@ -862,7 +870,7 @@ export default function Project() {
                     aria-label={`Preview ${p.title}`}
                   >
                     <img
-                      src={getImg(p.img)}
+                      src={getImg(p.img) || getShot(p.img)}
                       alt={`${p.title} — ${CAT_LABEL[p.cat]} screenshot`}
                       loading="lazy"
                       decoding="async"
@@ -964,7 +972,7 @@ export default function Project() {
 
               <div className="pd-image">
                 <img
-                  src={getImg(active.img, "full")}
+                  src={getImg(active.fullImg || active.img, "full") || getShot(active.fullImg || active.img)}
                   alt={`${active.title} preview`}
                 />
               </div>
