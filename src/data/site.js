@@ -54,6 +54,25 @@ export const PILLARS = [
    load only in the full-screen viewer. */
 export const FEATURED = [
   {
+    title: "Milink Stack",
+    shots: {
+      desktop: "milink-stack-desktop.jpg",
+      mobile: "milink-stack-mobile.jpg",
+      desktopSm: "milink-stack-desktop-sm.jpg",
+      mobileSm: "milink-stack-mobile-sm.jpg",
+    },
+    kind: "Learning Platform · Web App",
+    summary:
+      "A full-stack learning workspace with guided courses, hands-on coding, instant checks and projects from the fundamentals through MERN and Next.js.",
+    points: [
+      "12 courses and 665 short lessons across the modern web stack",
+      "Editable code exercises with browser previews, hints and answer checks",
+      "Guided and final projects, quizzes, interview practice and saved progress",
+    ],
+    tech: ["React", "CodeMirror", "Firebase", "Neon"],
+    live: "https://stack.milink.ca/",
+  },
+  {
     title: "Northstar Ops",
     shots: {
       desktop: "northstar-desktop.jpg",
