@@ -36,6 +36,14 @@ const PROJECTS = [
     tech: ["Next.js", "React", "TypeScript", "Playwright"],
   },
   {
+    title: "Driftline Journeys",
+    img: "driftline-journeys.jpg",
+    cat: "app",
+    live: "https://miladmo68.github.io/driftline-journeys/",
+    github: "https://github.com/miladmo68/driftline-journeys",
+    tech: ["React", "TypeScript", "Express", "Mongoose"],
+  },
+  {
     title: "Merefold Wardrobe",
     img: "merefold-wardrobe.png",
     cat: "app",
