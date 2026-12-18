@@ -36,6 +36,14 @@ const PROJECTS = [
     tech: ["Next.js", "React", "TypeScript", "Playwright"],
   },
   {
+    title: "Fieldnote",
+    img: "fieldnote-pet-care.jpg",
+    cat: "app",
+    live: "https://miladmo68.github.io/fieldnote-pet-care/",
+    github: "https://github.com/miladmo68/fieldnote-pet-care",
+    tech: ["Next.js", "React", "TypeScript", "Playwright"],
+  },
+  {
     title: "Driftline Journeys",
     img: "driftline-journeys.jpg",
     cat: "app",
