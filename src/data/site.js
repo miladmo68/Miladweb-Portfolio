@@ -133,7 +133,6 @@ export const FEATURED = [
     ],
     tech: ["Next.js", "Tailwind", "Supabase", "Stripe"],
     live: "https://milink.ca/",
-    github: "https://github.com/miladmo68/milink-pro",
   },
   {
     title: "MapleGuard Insurance",
